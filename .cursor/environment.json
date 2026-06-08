@@ -1,0 +1,4 @@
+{
+  "install": "echo 'Cloud Agent environment ready. Add project-specific install commands here (e.g. npm install).'",
+  "start": ""
+}
